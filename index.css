@@ -1,0 +1,44 @@
+body {
+  background-color: rgb(253, 255, 228);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* links center */
+  position: relative;
+}
+
+.logo-box {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.logo {
+  width: 40px;
+}
+
+.profile-avatar {
+    position: absolute;
+    right: 0;
+    }
+
+    .avatar {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+    }
+
+    .nav-links {
+      padding: 12px 30%;
+    }
+
+    .banner img {
+      padding: 0%;
+      width: 100%;
+      height:auto;
+      display: block;
+
+    }
+  
