@@ -1,0 +1,80 @@
+body {
+  background-color: rgb(158, 156, 156);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* links center */
+  position: relative;
+}
+
+.logo-box {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.logo {
+  width: 40px;
+}
+
+.profile-avatar {
+    position: absolute;
+    right: 0;
+    }
+
+    .avatar {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+    }
+
+    .nav-links {
+      padding: 12px 30%;
+    }
+
+
+/*--login page--*/
+.box {
+text-align: center;
+float: none;    
+}
+
+
+fieldset {
+    display: inline-block;
+    padding: calc(10px)
+}
+
+input {
+    font-size: 150%;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: 1px solid;
+    border-radius: 5px;
+    padding: 5px, 5px, 5px, 30px;
+    background-repeat: no-repeat;
+    background-position: 8px 9px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+input:focus {
+    background-color: beige;
+    border: 1px solid #b1e1e4;
+}
+
+input#email {
+    background-image: url(assits/message.png);
+}
+
+input#password {
+    background-image: url(assits/password-cracking.png);
+}
+
+.btn {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+}

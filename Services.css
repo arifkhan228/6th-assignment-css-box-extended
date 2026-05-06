@@ -1,11 +1,11 @@
 body {
-  background-color: rgb(253, 255, 228);
+  background-color: rgb(158, 156, 156);
 }
 
 .navbar {
   display: flex;
   align-items: center;
-  justify-content: center; /* links center */
+  justify-content: center;
   position: relative;
 }
 
@@ -35,9 +35,10 @@ body {
     }
 
     .s-banner img {
+      
       padding: 0%;
       width: 100%;
-      height:auto;
+      height:100%;
       display: block;
 
     }

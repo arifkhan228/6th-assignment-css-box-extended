@@ -1,0 +1,97 @@
+body {
+  background-color: rgb(158, 156, 156);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* links center */
+  position: relative;
+}
+
+.logo-box {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.logo {
+  width: 40px;
+}
+
+.profile-avatar {
+    position: absolute;
+    right: 0;
+    }
+
+    .avatar {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+    }
+
+    .nav-links {
+            padding: 12px 30%;
+    }
+
+    
+   /* table design*/
+    .table {
+      width: 600;
+      padding: 80px 20% 0px 20%;
+      
+    }
+
+    .table th, td {
+      padding: 7px 10px 10px 10px;
+    }
+
+    .table th {
+      transition: transform 0.3 ease;
+      width: 150px;
+      background-color: rgb(158, 157, 157);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 90;
+      border-color: rgb(211, 208, 208);
+      border-top-style: solid;
+      border-width: 2px;
+      border-bottom-color: black;
+      border-bottom-style: solid;
+      text-align: center;
+      animation: zoominout 2s infinite;
+    }
+
+    .table th:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes zoominout {
+      0% {transform: scale(1.);}
+      50% {transform: scale(1.1);}
+      100% {transform: scale(1);}
+    }
+    
+
+    .small-text{
+font-size: small;
+text-transform: lowercase;
+letter-spacing: normal;
+    }
+
+
+    td {
+      text-align: center;
+      font-size: medium;
+      background-color: rgb(220, 221, 221);
+
+    }
+
+    /*tr:first-chield th {
+      background-color: blue;
+      color: azure;
+    }
+
+    .tr1 {
+      color: black;
+    }/*
